@@ -1,1 +1,1 @@
-# go-js-hw5
+# goi5-js-hw-05
